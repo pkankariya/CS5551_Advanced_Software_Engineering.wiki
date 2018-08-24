@@ -10,7 +10,7 @@ Brackets
 
 Creatly
 
-https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Creatly.png
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Creatly.png)
 
 GitHub
 
@@ -19,4 +19,18 @@ GitHub
 Ionic
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Ionic_1.png)
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Ionic_2.png)
+
+Node & NPM
+
+https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Node%20%26%20NPM.png
+
+Webstorm
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Web%20Storm.png)
+
+Zen Hub Plugin
+
+https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP1_PK_8-24-18/Zen%20Hub.png
 
