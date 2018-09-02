@@ -77,4 +77,6 @@ _**Example 2:**_
 * http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state%20code/cityname.json
 * https://www.csi.cuny.edu/sites/default/files/pdf/administration/ops/2letterstabbrev.pdf
 * https://jsfiddle.net/meghanagabhushan/t0fn3a6h/
+* https://github.com/rjmfff/CS5551_Student46_ICP/wiki/ICP-%232-tutorial
+* https://www.w3schools.com/
 
