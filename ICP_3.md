@@ -1,4 +1,17 @@
-API text to speech
+# Data Extraction & Text-to-Speech Conversion
+The exercise is designed to enable the learning of extraction of specific information from a set of data using the API calls using corresponding ID and Key. Also, it helps in understanding and learning the integration of IBM Watson to convert text-to-speech.
+
+### Objective:
+Business use case is to obtain the nutritional information relating to the "Calories" and "Serving Weight in Grams" for the food item of user's choice. Also, the system should read aloud the food item for which the nutritional information is obtained.
+
+### Project Plan:
+User will be provided with a web interface involving a field to enter their food item. Once user provides the input, the action button made available shall retrieve the needed information as well as enable the system to announce the input of the user.
+
+### Development Tools Used:
+HTML has been used to provide the basic structure for interface. CSS has been used for styling the content. Java Script has been used for storing the API IDs and Keys to ensure security of the same. Angular JS has been used to connect with API to extract the information required as well connect to IBM Watson to convert the text to speech.
+
+### Source Code:
+
 
 ### References:
 * https://umkc.app.box.com/s/4imymo9j3wg7vcw8xk137isj9nyjn5ej
