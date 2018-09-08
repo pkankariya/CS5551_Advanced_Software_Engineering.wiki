@@ -13,15 +13,15 @@ HTML has been used to provide the basic structure for interface. CSS has been us
 ### Source Code:
 The approach in using the source code was similar to ICP2. Development has been done using HTML, CSS and Angular Java Script.
 
-> HTML CODE
+_**> HTML CODE**_
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/HTML%20Code.JPG)
 
-> CSS CODE
+_**> CSS CODE**_
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Style%20Code.JPG)
 
-> ANGULAR JS CODE
+_**> ANGULAR JS CODE**_
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Angular%20JS%20Code.JPG)
 
