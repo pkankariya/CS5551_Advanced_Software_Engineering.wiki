@@ -28,12 +28,25 @@ The approach in using the source code was similar to ICP2. Development has been 
 ### Application Access:
 Upon accessing the application, the user shall be displayed the following web page.
 
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Web%20Access%20Page.png)
+
 ### User Input:
 User shall be allowed to input text within the field made available.
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/User%20Input.png)
 
 ### User Output:
 Upon completion of the click action, the user shall be provided with the following information as oputput.
 
+_**Example 1:**_
+* Food item input - lentils
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/User%20Output%20View%201.png)
+
+_**Example 2:**_
+* Food item input - potato
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/User%20Output%20View%202.png)
 
 ### References:
 * https://umkc.app.box.com/s/4imymo9j3wg7vcw8xk137isj9nyjn5ej
