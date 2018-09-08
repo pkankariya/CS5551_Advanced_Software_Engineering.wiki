@@ -11,7 +11,19 @@ User will be provided with a web interface involving a field to enter their food
 HTML has been used to provide the basic structure for interface. CSS has been used for styling the content. Java Script has been used for storing the API IDs and Keys to ensure security of the same. Angular JS has been used to connect with API to extract the information required as well connect to IBM Watson to convert the text to speech.
 
 ### Source Code:
+The approach in using the source code was similar to ICP2. Development has been done using HTML, CSS and Angular Java Script.
 
+> HTML CODE
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/HTML%20Code.JPG)
+
+> CSS CODE
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Style%20Code.JPG)
+
+> ANGULAR JS CODE
+
+![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Angular%20JS%20Code.JPG)
 
 ### References:
 * https://umkc.app.box.com/s/4imymo9j3wg7vcw8xk137isj9nyjn5ej
