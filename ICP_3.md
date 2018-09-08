@@ -13,6 +13,10 @@ HTML has been used to provide the basic structure for interface. CSS has been us
 ### Source Code:
 The approach in using the source code was similar to ICP2. Development has been done using HTML, CSS and Angular Java Script.
 
+_**Video link to code execution:**_
+
+[Code execution validation ](https://www.youtube.com/watch?v=K4NHnfG_UWc&feature=youtu.be)
+
 > _**HTML CODE**_
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/HTML%20Code.JPG)
@@ -47,6 +51,7 @@ _**Example 2:**_
 * Food item input - potato
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/User%20Output%20View%202.png)
+
 
 ### References:
 * https://umkc.app.box.com/s/4imymo9j3wg7vcw8xk137isj9nyjn5ej
