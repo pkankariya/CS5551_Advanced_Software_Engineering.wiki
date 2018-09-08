@@ -25,6 +25,16 @@ The approach in using the source code was similar to ICP2. Development has been 
 
 ![](https://github.com/pkankariya/CS5551_Student23_ICP/blob/master/ICP3_PK_9-7-2018/images/Angular%20JS%20Code.JPG)
 
+### Application Access:
+Upon accessing the application, the user shall be displayed the following web page.
+
+### User Input:
+User shall be allowed to input text within the field made available.
+
+### User Output:
+Upon completion of the click action, the user shall be provided with the following information as oputput.
+
+
 ### References:
 * https://umkc.app.box.com/s/4imymo9j3wg7vcw8xk137isj9nyjn5ej
 * https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ce00ca8d-dab6-4eb0-981c-a87a0152d003
