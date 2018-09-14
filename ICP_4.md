@@ -4,12 +4,21 @@
 Business use case of the ICP is to successfully log into the translation application based on the username and password hard-coded. The application shall allow the user to translate content from one language into another. The user shall also be allowed to successfully logout of the application once the translation activity is complete.
 
 ### Project Plan:
-An android studio-based application shall be built providing the login page for the user to login using appropriate username and password. Upon the input of the appropriate credentials, the user shall complete the login action resulting from a click of a button. Now, the user shall be navigated to a screen allowing the user to choose two languages from list of available options. Next, the user shall be navigated to a page to input text in their source language and the user shall be displayed the output in the second language of user’s choice upon the click on the button enabling the translation process. The user shall be presented with another button to logout of the application and access the login page again.
+An android based application shall be made available launching the "Translate Activity" application. Upon successful login, the user shall be navigated to the translate activity page of the application. The default language of origin is set to "English" and the default language to translate to is set to "Hindi". The user shall be able to change this using the drop down option made available. Once done, the user shall be able to logout of the application.
+The credentials to access the application's functionality are:
 * Username: test
 * Password: asdf
 
 ### Development Tools:
-Android studio is going to be the major tool in the development of the application and its corresponding features as mentioned earlier.
+Android studio is going to be the major tool in the development of the application. The coding for the functions shall be done in Java, while the elements and UI udpates shall be made using XML. 
+The code shall be drafted in a way to follow the steps as follows.
+1. User accesses the application & access the login page.
+2. User shall be provide the appropriate credentials to successfully log into the application. The system shall use the Java code to verify the credentials on the back end.
+3. Upon success, the user shall be navigated to the Translate Activity page, the layout presented resulting from the corresponding XML file.
+4. User shall be able to input text in the field made available.
+5. Upon click of the Translate button, the system shall access the TranslateActivity function from the Java code to complete the action.
+6. On clicking the Logout button, the system shall access the LogoutActivity function from the Java code to exit the application.
+
 Include the screen shot of the language code list made available and its link in references below.
 
 ### Source Code:
