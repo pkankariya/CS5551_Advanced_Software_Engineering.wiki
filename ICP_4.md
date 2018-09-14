@@ -1,7 +1,7 @@
 # Android Studio Basics
 
 ### Objective:
-Business use case of the ICP is to update the existing login username and password validation to a different name and password. The translate activity also need to be updated to allow the user to select any two from the available language options available. One of this language shall be the input source of the user and the other shall be the target language in which the input shall be translated. A logout button also needs to be provided for the user to navigate back to the login page from the page where the translated information is displayed as output to the user.
+Business use case of the ICP is to successfully log into the translation application based on the username and password hard-coded. The application shall allow the user to translate content from one language into another. The user shall also be allowed to successfully logout of the application once the translation activity is complete.
 
 ### Project Plan:
 An android studio-based application shall be built providing the login page for the user to login using appropriate username and password. Upon the input of the appropriate credentials, the user shall complete the login action resulting from a click of a button. Now, the user shall be navigated to a screen allowing the user to choose two languages from list of available options. Next, the user shall be navigated to a page to input text in their source language and the user shall be displayed the output in the second language of user’s choice upon the click on the button enabling the translation process. The user shall be presented with another button to logout of the application and access the login page again.
