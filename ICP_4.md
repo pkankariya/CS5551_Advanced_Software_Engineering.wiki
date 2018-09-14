@@ -5,7 +5,10 @@ Business use case of the ICP is to successfully log into the translation applica
 
 ### Project Plan:
 An android studio-based application shall be built providing the login page for the user to login using appropriate username and password. Upon the input of the appropriate credentials, the user shall complete the login action resulting from a click of a button. Now, the user shall be navigated to a screen allowing the user to choose two languages from list of available options. Next, the user shall be navigated to a page to input text in their source language and the user shall be displayed the output in the second language of user’s choice upon the click on the button enabling the translation process. The user shall be presented with another button to logout of the application and access the login page again.
-Development Tools:
+* Username: test
+* Password: asdf
+
+### Development Tools:
 Android studio is going to be the major tool in the development of the application and its corresponding features as mentioned earlier.
 Include the screen shot of the language code list made available and its link in references below.
 
@@ -15,7 +18,7 @@ Include the screen shot of the language code list made available and its link in
 ### Application Functioning:
 •	Screen shots of different pages both before and after the input feed and action completion – user input and output displayed
 
-### Code Execution:
+**_Video link to code execution:_**
 [Code execution validation ](https://youtu.be/Z0IfEVXM-rM)
 
 ### Reference:
