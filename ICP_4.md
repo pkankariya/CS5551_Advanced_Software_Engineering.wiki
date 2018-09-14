@@ -1,5 +1,7 @@
 # Android Studio Basics
 
+[Android Concepts - Extra Credit](https://github.com/pkankariya/CS5551_Student23_ICP/wiki/ICP_4_Extra_Credit)
+
 ### Objective:
 Business use case of the ICP is to successfully log into the translation application based on the username and password hard-coded. The application shall allow the user to translate content from one language into another. The user shall also be allowed to successfully logout of the application once the translation activity is complete.
 
@@ -154,3 +156,4 @@ User shall be able to logout successfully upon completion of the activity as and
 * https://umkc.app.box.com/s/cpxd3bl0jpseqjyr1y4d68pj4wboakk4 (Language Codes)
 * https://developer.android.com/training/basics/firstapp/
 * https://www.youtube.com/watch?v=Z0IfEVXM-rM
+* https://github.com/pkankariya/CS5551_Student23_ICP/wiki/ICP_4_Extra_Credit
