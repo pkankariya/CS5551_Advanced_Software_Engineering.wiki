@@ -118,4 +118,5 @@ User shall be able to take picture as desired using the camera feature made avai
 * https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
 * https://www.w3schools.com/
 * https://stackoverflow.com/
+* https://github.com/rjmfff/CS5551_Student46_ICP/wiki/ICP-%235,-September-20th,-2018
 
